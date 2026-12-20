@@ -7,6 +7,7 @@
 [![ISA](https://img.shields.io/badge/ISA-AVX2%20%7C%20FMA%20%7C%20AVX--VNNI-e34f26)](https://github.com/Asmory/DiffSinger-ASM)
 [![Upstream](https://img.shields.io/badge/upstream-OpenVPI%2FDiffSinger-2ea44f)](https://github.com/openvpi/DiffSinger)
 [![Paper](https://img.shields.io/badge/arXiv-2105.02446-b31b1b)](https://arxiv.org/abs/2105.02446)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 DiffSinger-ASM runs the complete acoustic-to-waveform pipeline in C and
 handwritten x86-64 assembly. It keeps separate execution and performance
@@ -457,3 +458,7 @@ repository or release archives.
 Use voice models only with the voice owner's consent. This project follows the
 [upstream DiffSinger responsible-use notice](https://github.com/openvpi/DiffSinger#disclaimer):
 do not use it to generate a person's voice without permission.
+
+## License
+
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
